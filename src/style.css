@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: ${darkMode ? '#1e2329' : '#f1f1f1'};
+}
+
+::-webkit-scrollbar-thumb {
+  background: ${darkMode ? '#474d57' : '#888'};
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: ${darkMode ? '#565b65' : '#555'};
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for dark mode */
+.dark ::-webkit-scrollbar-track {
+  background: #1e2329;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #474d57;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #565b65;
+}
